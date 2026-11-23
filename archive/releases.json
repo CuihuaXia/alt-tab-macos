@@ -3,6 +3,21 @@
   "archive_repo": "CuihuaXia/alt-tab-macos",
   "releases": [
     {
+      "version": "11.10.2",
+      "tag": "v11.10.2",
+      "archive_tag": "archive-v11.10.2",
+      "published_at": "2026-11-16T15:34:44Z",
+      "minimum_macos": "12.0",
+      "asset": "AltTab-11.10.2.zip",
+      "size": 4885500,
+      "sparkle_ed_signature": "7FiOjP798xpWohY57ZbdQG3V5P4cFGEPXa9s+bOTDYbNKEL6Uht6BvvDNbsQH44v6NR1DOpRRR1wcu0tUHlBAg==",
+      "upstream_url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.10.2/AltTab-11.10.2.zip",
+      "upstream_release_page": "https://github.com/lwouis/alt-tab-macos/releases/tag/v11.10.2",
+      "sha256": "5a2a821a83be1092df0f63d2403359ef2f7d52ad39cec36d930e4c7554cc045b",
+      "archive_url": "https://github.com/CuihuaXia/alt-tab-macos/releases/download/archive-v11.10.2/AltTab-11.10.2.zip",
+      "archive_release_page": "https://github.com/CuihuaXia/alt-tab-macos/releases/tag/archive-v11.10.2"
+    },
+    {
       "version": "11.10.1",
       "tag": "v11.10.1",
       "archive_tag": "archive-v11.10.1",
@@ -243,5 +258,5 @@
       "archive_tag": "archive-v11.4.0"
     }
   ],
-  "updated_at": "2026-10-26T03:40:20Z"
+  "updated_at": "2026-11-23T03:27:29Z"
 }
